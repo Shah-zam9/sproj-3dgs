@@ -1,0 +1,8 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Large files made or downloaded by the scripts
+data/
+outputs/

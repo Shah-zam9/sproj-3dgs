@@ -1,0 +1,12 @@
+# Plain PyPI packages. torch and gsplat are installed separately by
+# setup_env.ps1 because they come from their own download sites and must
+# match each other (torch 2.4 + CUDA 12.4 + Python 3.10).
+
+setuptools        # gsplat imports torch.utils.cpp_extension, which needs it
+numpy
+pillow
+imageio
+matplotlib
+tqdm
+opencv-python     # Phase 5: reading frames from a video
+pycolmap          # Phase 5: camera poses from photos (structure from motion)
