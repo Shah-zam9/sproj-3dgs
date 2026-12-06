@@ -10,3 +10,4 @@ matplotlib
 tqdm
 opencv-python     # Phase 5: reading frames from a video
 pycolmap          # Phase 5: camera poses from photos (structure from motion)
+open_clip_torch==3.3.0   # 4.x wants torch 2.6+; direction_1/lerf_mask: CLIP picks an object from text

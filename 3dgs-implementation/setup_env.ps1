@@ -15,8 +15,9 @@ if (-not (Test-Path .venv)) {
     uv venv .venv --python 3.10
 }
 
-# 1. PyTorch built for CUDA 12.4 (~2.5 GB download)
-uv pip install --python .venv torch==2.4.1 --index-url https://download.pytorch.org/whl/cu124
+# 1. PyTorch (and torchvision, which open_clip needs) built for CUDA 12.4 (~2.5 GB).
+#    Installed first so step 3 does not pull a newer CPU-only torch.
+uv pip install --python .venv torch==2.4.1 torchvision==0.19.1 --index-url https://download.pytorch.org/whl/cu124
 
 # 2. gsplat, prebuilt for that exact torch/CUDA/Python combo
 uv pip install --python .venv $gsplatWheel

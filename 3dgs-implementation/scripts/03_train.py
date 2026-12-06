@@ -80,6 +80,8 @@ def parse_args():
     p.add_argument("--sh-degree", type=int, default=3)
     p.add_argument("--eval-every", type=int, default=1000)
     p.add_argument("--test-every", type=int, default=8, help="every n-th view is held out for testing")
+    p.add_argument("--test-prefix", default=None,
+                   help="COLMAP scenes: hold out the photos whose names start with this instead (LERF-Mask: test_)")
     p.add_argument("--seed", type=int, default=0)
     p.add_argument("--out", type=Path, default=ROOT / "outputs" / "03_lego")
     return p.parse_args()
@@ -113,7 +115,7 @@ def main():
     scene_path = Path(args.scene or download_lego(ROOT / "data"))
     synthetic = (scene_path / "transforms_train.json").exists()
     downscale = args.downscale or (4 if synthetic else 1)
-    scene = load_scene(scene_path, downscale, args.test_every)
+    scene = load_scene(scene_path, downscale, args.test_every, args.test_prefix)
     background = torch.tensor(scene.background, device=device)
     train_images = [im.to(device) for im in scene.train_images]
     test_images = [im.to(device) for im in scene.test_images]
