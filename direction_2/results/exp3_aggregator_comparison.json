@@ -1,0 +1,247 @@
+{
+ "scene": {
+  "n_views": 120,
+  "n_objects": 24,
+  "dim": 48,
+  "good_window": 0.9,
+  "face_offset": 1.0,
+  "bias_strength": 1.0,
+  "blur_frac": 0.15,
+  "noise": 0.35,
+  "seed": 7
+ },
+ "rules": [
+  "random",
+  "most_spread",
+  "evenly_spaced",
+  "most_coverage"
+ ],
+ "aggregators": [
+  "mean",
+  "spherical_median",
+  "trimmed_mean"
+ ],
+ "budgets": [
+  5,
+  12,
+  25,
+  120
+ ],
+ "n_seeds": 24,
+ "part_a_feature_quality": {
+  "biased": {
+   "cosine_distance": {
+    "mean": 0.31925856987568724,
+    "spherical_median": 0.3074717661794561,
+    "trimmed_mean": 0.31044973064242165
+   },
+   "improvement_over_mean": {
+    "mean": 0.0,
+    "spherical_median": 0.03691930243507846,
+    "trimmed_mean": 0.027591551376978107
+   },
+   "n_trials": 300,
+   "contamination": 0.45
+  },
+  "noise": {
+   "cosine_distance": {
+    "mean": 0.3183244209258639,
+    "spherical_median": 0.3189399843729627,
+    "trimmed_mean": 0.39213177156352247
+   },
+   "improvement_over_mean": {
+    "mean": 0.0,
+    "spherical_median": -0.0019337613033534318,
+    "trimmed_mean": -0.23186204320418113
+   },
+   "n_trials": 300,
+   "contamination": null
+  }
+ },
+ "part_b_retrieval_accuracy": {
+  "biased": {
+   "bias_strength": 1.0,
+   "label": "biased (names another object)",
+   "contamination": 0.6236786469344608,
+   "cells": {
+    "random|5": {
+     "mean": 0.3836805555555555,
+     "spherical_median": 0.3663194444444444,
+     "trimmed_mean": 0.3802083333333333
+    },
+    "random|12": {
+     "mean": 0.5607638888888888,
+     "spherical_median": 0.560763888888889,
+     "trimmed_mean": 0.5572916666666666
+    },
+    "random|25": {
+     "mean": 0.6822916666666666,
+     "spherical_median": 0.6597222222222222,
+     "trimmed_mean": 0.654513888888889
+    },
+    "random|120": {
+     "mean": 0.7916666666666666,
+     "spherical_median": 0.7916666666666666,
+     "trimmed_mean": 0.7083333333333334
+    },
+    "most_spread|5": {
+     "mean": 0.5,
+     "spherical_median": 0.5,
+     "trimmed_mean": 0.5
+    },
+    "most_spread|12": {
+     "mean": 0.625,
+     "spherical_median": 0.6666666666666666,
+     "trimmed_mean": 0.6666666666666666
+    },
+    "most_spread|25": {
+     "mean": 0.6666666666666666,
+     "spherical_median": 0.6666666666666666,
+     "trimmed_mean": 0.6666666666666666
+    },
+    "most_spread|120": {
+     "mean": 0.7916666666666666,
+     "spherical_median": 0.7916666666666666,
+     "trimmed_mean": 0.7083333333333334
+    },
+    "evenly_spaced|5": {
+     "mean": 0.4166666666666667,
+     "spherical_median": 0.5,
+     "trimmed_mean": 0.5
+    },
+    "evenly_spaced|12": {
+     "mean": 0.6666666666666666,
+     "spherical_median": 0.4166666666666667,
+     "trimmed_mean": 0.625
+    },
+    "evenly_spaced|25": {
+     "mean": 0.625,
+     "spherical_median": 0.7083333333333334,
+     "trimmed_mean": 0.5833333333333334
+    },
+    "evenly_spaced|120": {
+     "mean": 0.7916666666666666,
+     "spherical_median": 0.7916666666666666,
+     "trimmed_mean": 0.7083333333333334
+    },
+    "most_coverage|5": {
+     "mean": 0.125,
+     "spherical_median": 0.16666666666666666,
+     "trimmed_mean": 0.16666666666666666
+    },
+    "most_coverage|12": {
+     "mean": 0.16666666666666666,
+     "spherical_median": 0.20833333333333334,
+     "trimmed_mean": 0.25
+    },
+    "most_coverage|25": {
+     "mean": 0.4166666666666667,
+     "spherical_median": 0.4166666666666667,
+     "trimmed_mean": 0.3333333333333333
+    },
+    "most_coverage|120": {
+     "mean": 0.7916666666666666,
+     "spherical_median": 0.7916666666666666,
+     "trimmed_mean": 0.7083333333333334
+    }
+   }
+  },
+  "noise": {
+   "bias_strength": 0.0,
+   "label": "random noise (zero mean)",
+   "contamination": 0.6236786469344608,
+   "cells": {
+    "random|5": {
+     "mean": 0.37847222222222215,
+     "spherical_median": 0.359375,
+     "trimmed_mean": 0.3767361111111111
+    },
+    "random|12": {
+     "mean": 0.5868055555555556,
+     "spherical_median": 0.6024305555555555,
+     "trimmed_mean": 0.5920138888888888
+    },
+    "random|25": {
+     "mean": 0.7274305555555557,
+     "spherical_median": 0.71875,
+     "trimmed_mean": 0.7256944444444445
+    },
+    "random|120": {
+     "mean": 0.7916666666666666,
+     "spherical_median": 0.7916666666666666,
+     "trimmed_mean": 0.8333333333333334
+    },
+    "most_spread|5": {
+     "mean": 0.5,
+     "spherical_median": 0.5,
+     "trimmed_mean": 0.5
+    },
+    "most_spread|12": {
+     "mean": 0.6666666666666666,
+     "spherical_median": 0.6666666666666666,
+     "trimmed_mean": 0.625
+    },
+    "most_spread|25": {
+     "mean": 0.75,
+     "spherical_median": 0.7083333333333334,
+     "trimmed_mean": 0.75
+    },
+    "most_spread|120": {
+     "mean": 0.7916666666666666,
+     "spherical_median": 0.7916666666666666,
+     "trimmed_mean": 0.8333333333333334
+    },
+    "evenly_spaced|5": {
+     "mean": 0.4583333333333333,
+     "spherical_median": 0.5,
+     "trimmed_mean": 0.5
+    },
+    "evenly_spaced|12": {
+     "mean": 0.5833333333333334,
+     "spherical_median": 0.5,
+     "trimmed_mean": 0.625
+    },
+    "evenly_spaced|25": {
+     "mean": 0.75,
+     "spherical_median": 0.75,
+     "trimmed_mean": 0.7083333333333334
+    },
+    "evenly_spaced|120": {
+     "mean": 0.7916666666666666,
+     "spherical_median": 0.7916666666666666,
+     "trimmed_mean": 0.8333333333333334
+    },
+    "most_coverage|5": {
+     "mean": 0.16666666666666666,
+     "spherical_median": 0.20833333333333334,
+     "trimmed_mean": 0.16666666666666666
+    },
+    "most_coverage|12": {
+     "mean": 0.20833333333333334,
+     "spherical_median": 0.20833333333333334,
+     "trimmed_mean": 0.25
+    },
+    "most_coverage|25": {
+     "mean": 0.4583333333333333,
+     "spherical_median": 0.4583333333333333,
+     "trimmed_mean": 0.4583333333333333
+    },
+    "most_coverage|120": {
+     "mean": 0.7916666666666666,
+     "spherical_median": 0.7916666666666666,
+     "trimmed_mean": 0.8333333333333334
+    }
+   }
+  }
+ },
+ "part_b_median_minus_mean": {
+  "biased|spherical_median": 0.0001085069444444562,
+  "biased|trimmed_mean": -0.017795138888888864,
+  "noise|spherical_median": -0.0033637152777777866,
+  "noise|trimmed_mean": 0.013129340277777795
+ },
+ "survey_part_a_reference": {
+  "biased": 0.04,
+  "noise": -0.004
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "all_hold": true,
+ "checks": {
+  "submodularity": {
+   "trials": 400,
+   "worst_slack": -7.993605777301127e-15,
+   "holds": true
+  },
+  "monotonicity": {
+   "trials": 200,
+   "worst_step": 0.0,
+   "holds": true
+  },
+  "approximation_bound": {
+   "trials": 60,
+   "bound": 0.6321205588285577,
+   "worst_ratio": 0.9999999999999999,
+   "mean_ratio": 1.0,
+   "frac_exactly_optimal": 1.0,
+   "holds": true
+  },
+  "lazy_equals_naive": {
+   "trials": 50,
+   "worst_value_gap": 0.0,
+   "naive_evaluations": 6000,
+   "lazy_evaluations": 1177,
+   "speedup": 5.097706032285472,
+   "holds": true
+  }
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "scene": {
+  "n_views": 120,
+  "n_objects": 24,
+  "dim": 48,
+  "good_window": 0.9,
+  "face_offset": 1.0,
+  "bias_strength": 1.0,
+  "blur_frac": 0.15,
+  "noise": 0.35,
+  "seed": 7
+ },
+ "contamination": 0.6236786469344608,
+ "accuracy_all_photos": 0.7916666666666666,
+ "budget": 5,
+ "n_seeds": 24,
+ "seed_base": 0,
+ "rows": {
+  "most_coverage": {
+   "accuracy": 0.125,
+   "accuracy_std": 0.0,
+   "spread": 0.017724524502627625,
+   "spread_first_draw": 0.017724524502627625,
+   "n_runs": 1,
+   "views": [
+    98,
+    99,
+    107,
+    108,
+    110
+   ]
+  },
+  "oracle": {
+   "accuracy": 0.4166666666666667,
+   "accuracy_std": 0.0,
+   "spread": 0.018918881412705812,
+   "spread_first_draw": 0.018918881412705812,
+   "n_runs": 1,
+   "views": [
+    24,
+    23,
+    12,
+    13,
+    21
+   ]
+  },
+  "random": {
+   "accuracy": 0.3836805555555555,
+   "accuracy_std": 0.09469368155065724,
+   "spread": 0.6131036044145134,
+   "spread_first_draw": 0.5726136981359837,
+   "n_runs": 24,
+   "views": [
+    74,
+    60,
+    32,
+    36,
+    98
+   ]
+  },
+  "most_spread": {
+   "accuracy": 0.5,
+   "accuracy_std": 0.0,
+   "spread": 0.6404961088946756,
+   "spread_first_draw": 0.6404961088946756,
+   "n_runs": 1,
+   "views": [
+    1,
+    43,
+    26,
+    42,
+    81
+   ]
+  },
+  "evenly_spaced": {
+   "accuracy": 0.4166666666666667,
+   "accuracy_std": 0.0,
+   "spread": 0.8272570168420322,
+   "spread_first_draw": 0.8272570168420322,
+   "n_runs": 1,
+   "views": [
+    0,
+    30,
+    60,
+    89,
+    119
+   ]
+  },
+  "greedy_facility": {
+   "accuracy": 0.375,
+   "accuracy_std": 0.0,
+   "spread": 0.7903520149458874,
+   "spread_first_draw": 0.7903520149458874,
+   "n_runs": 1,
+   "views": [
+    98,
+    34,
+    66,
+    6,
+    24
+   ]
+  },
+  "greedy_saturated": {
+   "accuracy": 0.3333333333333333,
+   "accuracy_std": 0.0,
+   "spread": 0.40557060557030156,
+   "spread_first_draw": 0.40557060557030156,
+   "n_runs": 1,
+   "views": [
+    98,
+    99,
+    107,
+    18,
+    19
+   ]
+  },
+  "sharpest": {
+   "accuracy": 0.20833333333333334,
+   "accuracy_std": 0.0,
+   "spread": 0.0017795863467461315,
+   "spread_first_draw": 0.0017795863467461315,
+   "n_runs": 1,
+   "views": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ]
+  }
+ },
+ "replicates_survey": true
+}
